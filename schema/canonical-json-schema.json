@@ -1,0 +1,14 @@
+{
+  "\": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IA-DSL Canonical Message",
+  "type": "object",
+  "properties": {
+    "type": { "enum": ["ASSERT","OBSERVE","QUERY","ACTION","PLAN","DELTA","ERROR","META"] },
+    "payload": { "type": "object" },
+    "version": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "origin": { "type": "string" },
+    "target": { "type": "string" }
+  },
+  "required": ["type", "payload"]
+}
